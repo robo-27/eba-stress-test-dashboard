@@ -2,7 +2,7 @@
 
 Interactive dashboard on the **EBA 2025 EU-wide stress test**: how 64 European banks (17 countries) fare when a severe, hypothetical recession hits (EU real GDP -6.3%, unemployment +5.8 pp, equities -50%, commercial property -29.5%).
 
-**Live app:** _add your Streamlit link here_  
+**Live app:** https://eu-bank-stress-test.streamlit.app
 **Data:** EBA 2025 EU-wide stress test results (1 Aug 2025) and the ESRB/ECB adverse macro-financial scenario.
 
 ## What you can do in the app
