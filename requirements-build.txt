@@ -1,0 +1,4 @@
+# Only needed to rebuild data/*.csv from the original EBA files (scripts/build_data.py)
+pdfplumber>=0.11
+openpyxl>=3.1
+pandas>=2.0
